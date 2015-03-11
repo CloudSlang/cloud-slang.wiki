@@ -33,7 +33,7 @@
 
 ##Engine
 + Next 6 Months:
-	+ Support engine cluster
+	+ Support engine cluster (embedding)
 + Long Term:
    + Run control: pause/resume
    + Performance benchmarks
