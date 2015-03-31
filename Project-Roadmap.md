@@ -1,7 +1,7 @@
 #Project Roadmap
 
 ##Language
-+ Near Term:
++ Short Term:
 	+ Enrich language
 		+ Parallel : allow parallel execution of steps
 		+ Encrypted : allow to encrypt inputs + outputs of steps
@@ -13,7 +13,7 @@
    + Add scripting languages (Go,Ruby...)
 
 ## Content
-+ Near Term:
++ Short Term:
 	+ Add more Docker content
           * Support Docker Compose + Swarm + Machine
 	+ Add more Base content
