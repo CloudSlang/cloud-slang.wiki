@@ -23,17 +23,16 @@
    + Add OpenStack content
 
 ## Authoring
-+ Next Year: 
++ Long term: 
    + IDE Plugins
 	   + Autocomplete
 	   + Warnings
 	   + Errors
-+ Long Term:
-   + IDE Plugins
-	   + Debugger
++ Longer Term:
+   + Debugger capabilities 
 
 ##Engine
-+ Next 6 Months:
++ Short Term:
 	+ Support engine cluster (embedding)
 + Long Term:
    + Run control: pause/resume
