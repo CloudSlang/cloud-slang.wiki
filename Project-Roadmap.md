@@ -19,6 +19,9 @@
 	+ Add more Base content
           * Remote File Transfer operations
           * Basic OS(linux + windows) operations 
+  + Add Cloud content
+    * Amazon AWS operations
+    * DigitalOcean operations
 + Long Term:
    + Add OpenStack content
 
