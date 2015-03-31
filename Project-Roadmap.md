@@ -31,8 +31,7 @@
 	   + Autocomplete
 	   + Warnings
 	   + Errors
-+ Longer Term:
-   + Debugger capabilities 
+     + Debugger capabilities 
 
 ##Engine
 + Short Term:
