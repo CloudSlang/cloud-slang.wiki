@@ -1,23 +1,24 @@
 #Project Roadmap
 
 ##Language
-+ Next 6 Months:
++ Near Term:
 	+ Enrich language
-		+ Parallel
-		+ Encrypted
-	+ Extensible language
-	+ Test framework
+		+ Parallel : allow parallel execution of steps
+		+ Encrypted : allow to encrypt inputs + outputs of steps
+	+ Extensible language : add features to support extensibility of the DSL
+	+ Test framework : to test the workflows
 + Long Term:
-   + Support Mistral as a subset
-   + Add scripting languages
+   + Look how we integrate with OpenStack Mistral project
+   + Look at adding a DSL for modeling language (meant for deployment)
+   + Add scripting languages (Go,Ruby...)
 
 ## Content
-+ Next 6 Months:
++ Near Term:
 	+ Add more Docker content
+          * Support Docker Compose + Swarm + Machine
 	+ Add more Base content
-+ Next Year: 
-   + Continue adding Docker content
-   + Continue adding Base content
+          * Remote File Transfer operations
+          * Basic OS(linux + windows) operations 
 + Long Term:
    + Add OpenStack content
 
