@@ -22,6 +22,7 @@
   + Add Cloud content
     * Amazon AWS operations
     * DigitalOcean operations
+  + Please add your content suggestions to here :)
 + Long Term:
    + Add OpenStack content
 
