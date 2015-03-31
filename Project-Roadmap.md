@@ -9,7 +9,7 @@
 	+ Test framework : to test the workflows
 + Long Term:
    + Look how we integrate with OpenStack Mistral project
-   + Look at adding a DSL for modeling language (meant for deployment)
+   + Look at adding a DSL for modeling language (for deployment)
    + Add scripting languages (Go,Ruby...)
 
 ## Content
