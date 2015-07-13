@@ -1,12 +1,12 @@
 #Project Roadmap
 
-##Language
+##Language + CLI
 + Short Term:
 	+ Enrich language
-		+ Parallel : allow parallel execution of steps
 		+ Encrypted : allow to encrypt inputs + outputs of steps
 	+ Extensible language : add features to support extensibility of the DSL
-	+ Test framework : to test the workflows
+   + Running CLI as daemon/WebApp (adding REST API)
+ 
 + Long Term:
    + Look how we integrate with OpenStack Mistral project
    + Look at adding a DSL for modeling language (for deployment)
@@ -18,7 +18,10 @@
           * Support Docker Compose + Swarm + Machine
 	+ Add more Base content
           * Remote File Transfer operations
-          * Basic OS(linux + windows) operations 
+          * Basic OS(linux + windows) operations
+  + CM tools
+    * Chef
+    * Ansible
   + Add Cloud content
     * Amazon AWS operations
     * DigitalOcean operations
@@ -26,6 +29,7 @@
     * Microsoft Azure Operations
   + Please add your content suggestions to here :)
 + Long Term:
+   + Support content versions
    + Add OpenStack content
 
 ## Authoring
