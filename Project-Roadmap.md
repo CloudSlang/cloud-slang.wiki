@@ -22,6 +22,9 @@
   + CM tools
     * Chef
     * Ansible
+  + VM
+    * VMware
+    * vSphere?
   + Add Cloud content
     * Amazon AWS operations
     * DigitalOcean operations
