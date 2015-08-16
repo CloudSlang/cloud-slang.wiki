@@ -6,6 +6,7 @@
 		+ Encrypted : allow to encrypt inputs + outputs of steps
 	+ Extensible language : add features to support extensibility of the DSL
    + Running CLI as daemon/WebApp (adding REST API)
+   + Usability features for DSL
  
 + Long Term:
    + Look how we integrate with OpenStack Mistral project
@@ -15,7 +16,7 @@
 ## Content
 + Short Term:
 	+ Add more Docker content
-          * Support Docker Compose + Swarm + Machine
+          * Support Docker Compose + Machine
 	+ Add more Base content
           * Remote File Transfer operations
           * Basic OS(linux + windows) operations
@@ -34,6 +35,7 @@
 + Long Term:
    + Support content versions
    + Add OpenStack content
+   + Better content distro Mechanism
 
 ## Authoring
 + Long term: 
