@@ -43,6 +43,7 @@
 	   + Autocomplete
 	   + Warnings
 	   + Errors
+     + Compile 
      + Debugger capabilities 
 
 ##Engine
