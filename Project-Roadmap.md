@@ -12,6 +12,7 @@
    + Look how we integrate with OpenStack Mistral project
    + Look at adding a DSL for modeling language (for deployment)
    + Add scripting languages (Go,Ruby...)
+   + New CLI in GOLANG
 
 ## Content
 + Short Term:
