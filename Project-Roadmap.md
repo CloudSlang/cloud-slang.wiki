@@ -2,14 +2,15 @@
 
 ## Short Term
 
-+ Encrypted inputs and outputs
-+ Flow description
-+ Backward compatability
++ Sensitive inputs and outputs
++ Sensitive system properties
++ Backward compatibility
++ Dynamic navigation based on output values
 
 ### Content
 
 + Define two Docker related use cases
-+ VMware
++ Amazon
 
 ## Medium Term
 
