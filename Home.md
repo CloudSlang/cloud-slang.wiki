@@ -1,1 +1,1 @@
-Welcome to the score-language wiki!
+http://cloudslang-docs.readthedocs.io/en/latest/
